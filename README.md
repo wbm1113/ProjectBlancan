@@ -5,6 +5,8 @@ It uses a staged LangGraph workflow with quality governance to turn design input
 
 ## Architecture Diagram
 
+<img width="1070" height="843" alt="image" src="https://github.com/user-attachments/assets/83081ee2-fab9-4231-87cd-bdcb08695f10" />
+
 https://miro.com/app/board/uXjVHZT4zFY=/
 
 ## Why this project
