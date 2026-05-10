@@ -100,6 +100,8 @@ Constraint Tuning: Future iterations could include a "State-Aware Skip Logic" fo
 
 Multimodal Expansion: Integration of a Vision Node to perform real-time "Asset Fit" checks, automatically triggering DALL-E 3 or Stable Diffusion when the sprite_consult node identifies a registry gap.
 
+Deterministic Context Prefixting: Identifying opportunities to re-engineer the data injection sequence by moving the high-volume sprite manifest to an immutable prompt prefix. This would enable provider-level KV-caching (e.g., Anthropic Prompt Caching), potentially reducing recurring input costs by up to 90% and significantly lowering p99 latency for high-frequency asset validation cycles. 
+
 ## License
 
 This project is open-sourced under the MIT license, with design IP protected under Creative Commons. See LICENSE for details.
